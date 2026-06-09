@@ -1,0 +1,48 @@
+
+> samtulan@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.3
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/12) ...
+ ⨯ useSearchParams() should be wrapped in a suspense boundary at page "/". Read more: https://nextjs.org/docs/messages/missing-suspense-with-csr-bailout
+    at a (/Users/vanshika/Downloads/samtulan2/.next/server/chunks/159.js:1:30602)
+    at c (/Users/vanshika/Downloads/samtulan2/.next/server/chunks/159.js:1:41599)
+    at h (/Users/vanshika/Downloads/samtulan2/.next/server/app/page.js:1:6891)
+    at nj (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:46251)
+    at nM (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:47571)
+    at nN (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:64546)
+    at nI (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:47010)
+    at nM (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:47717)
+    at nM (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:61546)
+    at nN (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:64546)
+
+Error occurred prerendering page "/". Read more: https://nextjs.org/docs/messages/prerender-error
+
+ ⨯ useSearchParams() should be wrapped in a suspense boundary at page "/watch". Read more: https://nextjs.org/docs/messages/missing-suspense-with-csr-bailout
+    at a (/Users/vanshika/Downloads/samtulan2/.next/server/chunks/159.js:1:30602)
+    at c (/Users/vanshika/Downloads/samtulan2/.next/server/chunks/159.js:1:41599)
+    at x (/Users/vanshika/Downloads/samtulan2/.next/server/app/watch/page.js:1:3617)
+    at nj (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:46251)
+    at nM (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:47571)
+    at nN (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:64546)
+    at nI (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:47010)
+    at nM (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:47717)
+    at nM (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:61546)
+    at nN (/Users/vanshika/Downloads/samtulan2/node_modules/next/dist/compiled/next-server/app-page.runtime.prod.js:12:64546)
+
+Error occurred prerendering page "/watch". Read more: https://nextjs.org/docs/messages/prerender-error
+
+   Generating static pages (3/12) 
+   Generating static pages (6/12) 
+   Generating static pages (9/12) 
+ ✓ Generating static pages (12/12)
+
+> Export encountered errors on following paths:
+	/page: /
+	/watch/page: /watch
